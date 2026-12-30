@@ -543,6 +543,46 @@ h1, h2, h3, h4 { line-height: 1.2; font-weight: 600; text-wrap: balance; }
 .projects-empty i { font-size: 2rem; color: var(--accent); }
 .projects-empty p { color: var(--muted); max-width: 46ch; }
 
+/* --- 7a. PROCESADOR ANIMADO (próximos proyectos) --- */
+.chip-loader { text-align: center; margin-bottom: clamp(64px, 9vw, 104px); }
+.chip-loader h3 { font-size: clamp(1.25rem, 2.4vw, 1.6rem); font-weight: 600; line-height: 1.3; margin: 22px 0 8px; }
+.chip-loader p { color: var(--muted); max-width: 520px; margin: 0 auto; text-wrap: balance; }
+
+/* En pantallas chicas el dibujo mantiene su tamaño y se recorta a los lados */
+.chip-stage {
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent);
+    mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent);
+}
+.chip-stage svg {
+    display: block;
+    position: relative;
+    left: 50%;
+    width: max(100%, 720px);
+    max-width: none;
+    height: auto;
+    transform: translateX(-50%);
+}
+
+.chip-trace { fill: none; stroke: #275661; stroke-width: 1.1; }
+.chip-pulse { --l: 22px; fill: none; animation: chip-run 4s linear infinite; stroke-dasharray: var(--l) calc(100px - var(--l)); }
+.chip-pulse.tail { stroke: #06b6d4; stroke-width: 1.2; opacity: 0.35; }
+.chip-pulse.mid { --l: 11px; stroke: #22d3ee; stroke-width: 1.4; opacity: 0.8; }
+.chip-pulse.head { --l: 2px; stroke: #e6fdff; stroke-width: 1.9; stroke-linecap: round; }
+.chip-vias { fill: var(--bg); stroke: #2a5c67; stroke-width: 1.2; }
+.chip-pins rect { fill: #2b5964; animation: chip-pin 2s ease-in-out infinite; }
+.chip-halo { animation: chip-breathe 4s ease-in-out infinite; }
+.chip-scan { animation: chip-scan 4s ease-in-out infinite; }
+.chip-code { fill: none; stroke: #d8fbff; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+
+@keyframes chip-run { from { stroke-dashoffset: var(--l); } to { stroke-dashoffset: calc(var(--l) - 100px); } }
+@keyframes chip-pin { 0%, 60%, 100% { fill: #2b5964; } 25% { fill: #67e8f9; } }
+@keyframes chip-breathe { 0%, 100% { opacity: 0.45; } 50% { opacity: 0.9; } }
+@keyframes chip-scan { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(124px); } }
+
+/* Se detiene cuando no está en pantalla para no gastar batería */
+.chip-loader.paused * { animation-play-state: paused !important; }
+
 /* --- 7b. CERTIFICACIONES Y TECNOLOGÍAS --- */
 /* Franja de logos dentro de la portada */
 .hero-marquee { margin: 22px auto 0; width: min(760px, 92vw); }
@@ -1042,6 +1082,7 @@ option { background: var(--bg); color: var(--text); }
     html { scroll-behavior: auto; }
     .marquee { overflow-x: auto; -webkit-mask-image: none; mask-image: none; }
     .marquee-track { animation: none !important; }
+    .chip-pulse, .chip-scan { display: none; }
     *, *::before, *::after {
         animation-duration: 0.01ms !important;
         animation-iteration-count: 1 !important;

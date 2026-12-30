@@ -88,6 +88,14 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         }, { rootMargin: '-45% 0px -50% 0px' });
         sections.forEach(section => observer.observe(section));
+
+        /* Procesador animado: solo se mueve mientras está a la vista */
+        const chip = document.getElementById('chip-loader');
+        if (chip) {
+            new IntersectionObserver(([entry]) => {
+                chip.classList.toggle('paused', !entry.isIntersecting);
+            }).observe(chip);
+        }
     }
 
     /* --- 4b. "Conoce más" en Nosotros --- */
