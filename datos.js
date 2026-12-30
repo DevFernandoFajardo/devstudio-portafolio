@@ -47,6 +47,7 @@ const TECNOLOGIAS = [
    - color: tono del brillo detrás de las capturas (código hex, opcional).
    - Las capturas de PC se muestran en un marco de navegador y las de celular
      en un marco de teléfono; la página lo detecta sola por la forma de la imagen.
+   - soloPortada: true deja solo la imagen grande, sin miniaturas ni botón (opcional).
    - enlace: opcional, URL del sitio en vivo (déjalo '' si es un sistema privado).
    - Si la lista queda vacía, la sección muestra un mensaje de "en preparación".   */
 const PROYECTOS = [
@@ -66,6 +67,7 @@ const PROYECTOS = [
         titulo: 'Sistema de Gestión para Sanatorio Médico',
         color: '#2bb3c9',
         categoria: 'Sistema web y aplicación móvil · Salud',
+        soloPortada: true,
         descripcion: 'Sistema web y aplicación móvil para la gestión integral de un sanatorio. Reúne en un solo lugar la agenda de citas, el registro de pacientes, el equipo médico y el inventario de medicamentos, con acceso seguro según el rol de cada colaborador, ya sea desde la computadora o desde la app en el celular.',
         tecnologias: [],
         imagenes: [

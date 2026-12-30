@@ -208,7 +208,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 body.appendChild(tags);
             }
 
-            if (images.length > 1) {
+            /* soloPortada: deja solo la imagen grande, sin miniaturas ni botón */
+            if (images.length > 1 && !p.soloPortada) {
                 const thumbs = el('ul', 'showcase-thumbs');
                 thumbs.setAttribute('aria-label', 'Capturas del proyecto');
                 images.forEach((image, n) => {
@@ -229,7 +230,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
 
             const actions = el('div', 'showcase-actions');
-            if (images.length) {
+            if (images.length && !p.soloPortada) {
                 const view = el('button', 'btn btn-ghost btn-sm');
                 view.type = 'button';
                 view.innerHTML = '<i class="fas fa-expand" aria-hidden="true"></i> ';
@@ -245,7 +246,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 link.innerHTML = 'Visitar sitio <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>';
                 actions.appendChild(link);
             }
-            body.appendChild(actions);
+            if (actions.children.length) body.appendChild(actions);
 
             row.appendChild(body);
             grid.appendChild(row);
