@@ -208,7 +208,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 body.appendChild(tags);
             }
 
-            /* soloPortada: deja solo la imagen grande, sin miniaturas ni botón */
+            /* soloPortada: deja solo la imagen grande, sin miniaturas */
             if (images.length > 1 && !p.soloPortada) {
                 const thumbs = el('ul', 'showcase-thumbs');
                 thumbs.setAttribute('aria-label', 'Capturas del proyecto');
@@ -230,14 +230,6 @@ document.addEventListener('DOMContentLoaded', () => {
             }
 
             const actions = el('div', 'showcase-actions');
-            if (images.length && !p.soloPortada) {
-                const view = el('button', 'btn btn-ghost btn-sm');
-                view.type = 'button';
-                view.innerHTML = '<i class="fas fa-expand" aria-hidden="true"></i> ';
-                view.appendChild(document.createTextNode(images.length > 1 ? `Ver ${images.length} capturas` : 'Ver captura'));
-                view.addEventListener('click', () => openLightbox(index, 0));
-                actions.appendChild(view);
-            }
             if (p.enlace) {
                 const link = el('a', 'btn btn-primary btn-sm');
                 link.href = p.enlace;

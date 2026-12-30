@@ -47,7 +47,7 @@ const TECNOLOGIAS = [
    - color: tono del brillo detrás de las capturas (código hex, opcional).
    - Las capturas de PC se muestran en un marco de navegador y las de celular
      en un marco de teléfono; la página lo detecta sola por la forma de la imagen.
-   - soloPortada: true deja solo la imagen grande, sin miniaturas ni botón (opcional).
+   - soloPortada: true deja solo la imagen grande, sin miniaturas (opcional).
    - enlace: opcional, URL del sitio en vivo (déjalo '' si es un sistema privado).
    - Si la lista queda vacía, la sección muestra un mensaje de "en preparación".   */
 const PROYECTOS = [
