@@ -371,7 +371,6 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     const channelList = document.getElementById('contact-channels');
-    const socialList = document.getElementById('footer-social');
 
     channels.forEach(ch => {
         const external = !ch.href.startsWith('mailto:');
@@ -387,16 +386,6 @@ document.addEventListener('DOMContentLoaded', () => {
             a.appendChild(text);
             li.appendChild(a);
             channelList.appendChild(li);
-        }
-        if (socialList) {
-            const li = el('li');
-            const a = el('a');
-            a.href = ch.href;
-            a.setAttribute('aria-label', ch.label);
-            if (external) { a.target = '_blank'; a.rel = 'noopener'; }
-            a.innerHTML = `<i class="${ch.icon}" aria-hidden="true"></i>`;
-            li.appendChild(a);
-            socialList.appendChild(li);
         }
     });
 

@@ -881,19 +881,6 @@ option { background: var(--bg); color: var(--text); }
 .footer-brand { font-size: 1.3rem; }
 .footer p { color: var(--muted); font-size: 0.88rem; }
 
-.footer-social { display: flex; gap: 8px; }
-.footer-social a {
-    width: 40px;
-    height: 40px;
-    display: grid;
-    place-items: center;
-    border-radius: 50%;
-    border: 1px solid var(--border);
-    color: var(--muted);
-    transition: color 0.2s, border-color 0.2s;
-}
-.footer-social a:hover { color: var(--accent); border-color: var(--border-strong); }
-
 /* --- 11. VISOR DE CAPTURAS --- */
 .lightbox {
     width: min(1200px, 94vw);
