@@ -160,7 +160,7 @@
                     <div class="chip-stage" aria-hidden="true">
                         <div class="chip-field"><svg class="chip-lines" viewBox="0 0 1072 256" focusable="false">
                             <defs>
-                                <radialGradient id="chip-glow"><stop offset="0" stop-color="#22d3ee" stop-opacity=".5"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+                                <clipPath id="chip-inside"><rect x="478" y="70" width="116" height="116" rx="11"/></clipPath>
                                 <radialGradient id="chip-blue"><stop offset="0" stop-color="#3b82f6" stop-opacity=".8"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></radialGradient>
                                 <radialGradient id="chip-cyan"><stop offset="0" stop-color="#22d3ee" stop-opacity=".7"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
                                 <path id="chip-t0" pathLength="100" d="M0 14H322L394.7 86.7H536"/>
@@ -176,7 +176,6 @@
                                 <path id="chip-t10" pathLength="100" d="M60 242H322L394.7 169.3H536"/>
                                 <path id="chip-t11" pathLength="100" d="M976 242H750L677.3 169.3H536"/>
                             </defs>
-                            <circle class="chip-halo" cx="536" cy="128" r="128" fill="url(#chip-glow)"/>
                             <use href="#chip-t0" class="chip-trace"/><use href="#chip-t0" class="chip-pulse tail" style="animation-duration:2s;animation-delay:-0s"/><use href="#chip-t0" class="chip-pulse mid" style="animation-duration:2s;animation-delay:-0s"/><use href="#chip-t0" class="chip-pulse head" style="animation-duration:2s;animation-delay:-0s"/>
                             <use href="#chip-t1" class="chip-trace"/><use href="#chip-t1" class="chip-pulse tail" style="animation-duration:2s;animation-delay:-1.3s"/><use href="#chip-t1" class="chip-pulse mid" style="animation-duration:2s;animation-delay:-1.3s"/><use href="#chip-t1" class="chip-pulse head" style="animation-duration:2s;animation-delay:-1.3s"/>
                             <use href="#chip-t2" class="chip-trace"/><use href="#chip-t2" class="chip-pulse tail" style="animation-duration:4s;animation-delay:-2.3s"/><use href="#chip-t2" class="chip-pulse mid" style="animation-duration:4s;animation-delay:-2.3s"/><use href="#chip-t2" class="chip-pulse head" style="animation-duration:4s;animation-delay:-2.3s"/>
@@ -190,7 +189,7 @@
                             <use href="#chip-t10" class="chip-trace"/><use href="#chip-t10" class="chip-pulse tail" style="animation-duration:4s;animation-delay:-1.8s"/><use href="#chip-t10" class="chip-pulse mid" style="animation-duration:4s;animation-delay:-1.8s"/><use href="#chip-t10" class="chip-pulse head" style="animation-duration:4s;animation-delay:-1.8s"/>
                             <use href="#chip-t11" class="chip-trace"/><use href="#chip-t11" class="chip-pulse tail" style="animation-duration:4s;animation-delay:-3.1s"/><use href="#chip-t11" class="chip-pulse mid" style="animation-duration:4s;animation-delay:-3.1s"/><use href="#chip-t11" class="chip-pulse head" style="animation-duration:4s;animation-delay:-3.1s"/>
                             <g class="chip-vias"><circle cx="96" cy="50" r="4"/><circle cx="922" cy="50" r="4"/><circle cx="150" cy="166" r="4"/><circle cx="1012" cy="166" r="4"/><circle cx="60" cy="242" r="4"/><circle cx="976" cy="242" r="4"/></g>
-                            <g class="chip-orbs">
+                            <g class="chip-orbs" clip-path="url(#chip-inside)">
                                 <circle class="a" cx="500" cy="98" r="50" fill="url(#chip-cyan)"/>
                                 <circle class="b" cx="570" cy="160" r="54" fill="url(#chip-blue)"/>
                             </g>

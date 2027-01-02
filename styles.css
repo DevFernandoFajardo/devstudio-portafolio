@@ -571,10 +571,8 @@ h1, h2, h3, h4 { line-height: 1.2; font-weight: 600; text-wrap: balance; }
 .chip-pulse.mid { --l: 11px; stroke: #22d3ee; stroke-width: 1.4; opacity: 0.8; }
 .chip-pulse.head { --l: 2px; stroke: #e6fdff; stroke-width: 1.9; stroke-linecap: round; }
 .chip-vias { fill: var(--bg); stroke: #2a5c67; stroke-width: 1.2; }
-.chip-halo { animation: chip-breathe 4s ease-in-out infinite; }
-
 /* Luces de color que se mueven detrás del cristal */
-.chip-orbs { opacity: 0.2; }
+.chip-orbs { opacity: 0.42; }
 .chip-orbs .a { animation: chip-orb 8s ease-in-out infinite; }
 .chip-orbs .b { animation: chip-orb-b 8s ease-in-out infinite; }
 
@@ -615,7 +613,6 @@ h1, h2, h3, h4 { line-height: 1.2; font-weight: 600; text-wrap: balance; }
 .chip-code { stroke: #ecfeff; stroke-width: 1.9; }
 
 @keyframes chip-run { from { stroke-dashoffset: var(--l); } to { stroke-dashoffset: calc(var(--l) - 100px); } }
-@keyframes chip-breathe { 0%, 100% { opacity: 0.45; } 50% { opacity: 0.9; } }
 @keyframes chip-scan { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(714%); } }
 @keyframes chip-orb { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(38px, 16px); } }
 @keyframes chip-orb-b { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(-40px, -6px); } }
