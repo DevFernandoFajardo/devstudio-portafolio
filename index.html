@@ -158,23 +158,23 @@
                 <!-- Animación: próximos proyectos en desarrollo -->
                 <div class="chip-loader" id="chip-loader">
                     <div class="chip-stage" aria-hidden="true">
-                        <svg viewBox="0 0 1072 256" focusable="false">
+                        <div class="chip-field"><svg class="chip-lines" viewBox="0 0 1072 256" focusable="false">
                             <defs>
                                 <radialGradient id="chip-glow"><stop offset="0" stop-color="#22d3ee" stop-opacity=".5"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
-                                <linearGradient id="chip-light" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#67e8f9" stop-opacity="0"/><stop offset=".5" stop-color="#67e8f9" stop-opacity=".5"/><stop offset="1" stop-color="#67e8f9" stop-opacity="0"/></linearGradient>
-                                <clipPath id="chip-clip"><rect x="475" y="67" width="122" height="122" rx="21"/></clipPath>
-                                <path id="chip-t0" pathLength="100" d="M0 14H322L394.7 86.7H466"/>
-                                <path id="chip-t1" pathLength="100" d="M1072 14H750L677.3 86.7H606"/>
-                                <path id="chip-t2" pathLength="100" d="M96 50H300L353.2 103.2H466"/>
-                                <path id="chip-t3" pathLength="100" d="M922 50H772L718.8 103.2H606"/>
-                                <path id="chip-t4" pathLength="100" d="M0 90H286L315.7 119.7H466"/>
-                                <path id="chip-t5" pathLength="100" d="M1072 90H786L756.3 119.7H606"/>
-                                <path id="chip-t6" pathLength="100" d="M150 166H286L315.7 136.3H466"/>
-                                <path id="chip-t7" pathLength="100" d="M1012 166H786L756.3 136.3H606"/>
-                                <path id="chip-t8" pathLength="100" d="M0 206H300L353.2 152.8H466"/>
-                                <path id="chip-t9" pathLength="100" d="M1072 206H772L718.8 152.8H606"/>
-                                <path id="chip-t10" pathLength="100" d="M60 242H322L394.7 169.3H466"/>
-                                <path id="chip-t11" pathLength="100" d="M976 242H750L677.3 169.3H606"/>
+                                <radialGradient id="chip-blue"><stop offset="0" stop-color="#3b82f6" stop-opacity=".8"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></radialGradient>
+                                <radialGradient id="chip-cyan"><stop offset="0" stop-color="#22d3ee" stop-opacity=".7"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+                                <path id="chip-t0" pathLength="100" d="M0 14H322L394.7 86.7H536"/>
+                                <path id="chip-t1" pathLength="100" d="M1072 14H750L677.3 86.7H536"/>
+                                <path id="chip-t2" pathLength="100" d="M96 50H300L353.2 103.2H536"/>
+                                <path id="chip-t3" pathLength="100" d="M922 50H772L718.8 103.2H536"/>
+                                <path id="chip-t4" pathLength="100" d="M0 90H286L315.7 119.7H536"/>
+                                <path id="chip-t5" pathLength="100" d="M1072 90H786L756.3 119.7H536"/>
+                                <path id="chip-t6" pathLength="100" d="M150 166H286L315.7 136.3H536"/>
+                                <path id="chip-t7" pathLength="100" d="M1012 166H786L756.3 136.3H536"/>
+                                <path id="chip-t8" pathLength="100" d="M0 206H300L353.2 152.8H536"/>
+                                <path id="chip-t9" pathLength="100" d="M1072 206H772L718.8 152.8H536"/>
+                                <path id="chip-t10" pathLength="100" d="M60 242H322L394.7 169.3H536"/>
+                                <path id="chip-t11" pathLength="100" d="M976 242H750L677.3 169.3H536"/>
                             </defs>
                             <circle class="chip-halo" cx="536" cy="128" r="128" fill="url(#chip-glow)"/>
                             <use href="#chip-t0" class="chip-trace"/><use href="#chip-t0" class="chip-pulse tail" style="animation-duration:2s;animation-delay:-0s"/><use href="#chip-t0" class="chip-pulse mid" style="animation-duration:2s;animation-delay:-0s"/><use href="#chip-t0" class="chip-pulse head" style="animation-duration:2s;animation-delay:-0s"/>
@@ -190,11 +190,28 @@
                             <use href="#chip-t10" class="chip-trace"/><use href="#chip-t10" class="chip-pulse tail" style="animation-duration:4s;animation-delay:-1.8s"/><use href="#chip-t10" class="chip-pulse mid" style="animation-duration:4s;animation-delay:-1.8s"/><use href="#chip-t10" class="chip-pulse head" style="animation-duration:4s;animation-delay:-1.8s"/>
                             <use href="#chip-t11" class="chip-trace"/><use href="#chip-t11" class="chip-pulse tail" style="animation-duration:4s;animation-delay:-3.1s"/><use href="#chip-t11" class="chip-pulse mid" style="animation-duration:4s;animation-delay:-3.1s"/><use href="#chip-t11" class="chip-pulse head" style="animation-duration:4s;animation-delay:-3.1s"/>
                             <g class="chip-vias"><circle cx="96" cy="50" r="4"/><circle cx="922" cy="50" r="4"/><circle cx="150" cy="166" r="4"/><circle cx="1012" cy="166" r="4"/><circle cx="60" cy="242" r="4"/><circle cx="976" cy="242" r="4"/></g>
-                            <g class="chip-pins"><rect x="466" y="85.6" width="8" height="2.2" rx="1" style="animation-delay:-0s"/><rect x="598" y="85.6" width="8" height="2.2" rx="1" style="animation-delay:-0.4s"/><rect x="493.6" y="58" width="2.2" height="8" rx="1" style="animation-delay:-0.7s"/><rect x="493.6" y="190" width="2.2" height="8" rx="1" style="animation-delay:-1.1s"/><rect x="466" y="102.1" width="8" height="2.2" rx="1" style="animation-delay:-1.5s"/><rect x="598" y="102.1" width="8" height="2.2" rx="1" style="animation-delay:-1.9s"/><rect x="510.1" y="58" width="2.2" height="8" rx="1" style="animation-delay:-0.2s"/><rect x="510.1" y="190" width="2.2" height="8" rx="1" style="animation-delay:-0.6s"/><rect x="466" y="118.6" width="8" height="2.2" rx="1" style="animation-delay:-1s"/><rect x="598" y="118.6" width="8" height="2.2" rx="1" style="animation-delay:-1.3s"/><rect x="526.6" y="58" width="2.2" height="8" rx="1" style="animation-delay:-1.7s"/><rect x="526.6" y="190" width="2.2" height="8" rx="1" style="animation-delay:-0.1s"/><rect x="466" y="135.2" width="8" height="2.2" rx="1" style="animation-delay:-0.4s"/><rect x="598" y="135.2" width="8" height="2.2" rx="1" style="animation-delay:-0.8s"/><rect x="543.2" y="58" width="2.2" height="8" rx="1" style="animation-delay:-1.2s"/><rect x="543.2" y="190" width="2.2" height="8" rx="1" style="animation-delay:-1.5s"/><rect x="466" y="151.7" width="8" height="2.2" rx="1" style="animation-delay:-1.9s"/><rect x="598" y="151.7" width="8" height="2.2" rx="1" style="animation-delay:-0.3s"/><rect x="559.7" y="58" width="2.2" height="8" rx="1" style="animation-delay:-0.7s"/><rect x="559.7" y="190" width="2.2" height="8" rx="1" style="animation-delay:-1s"/><rect x="466" y="168.2" width="8" height="2.2" rx="1" style="animation-delay:-1.4s"/><rect x="598" y="168.2" width="8" height="2.2" rx="1" style="animation-delay:-1.8s"/><rect x="576.2" y="58" width="2.2" height="8" rx="1" style="animation-delay:-0.1s"/><rect x="576.2" y="190" width="2.2" height="8" rx="1" style="animation-delay:-0.5s"/></g>
-                            <rect x="474" y="66" width="124" height="124" rx="22" fill="#0a1214" stroke="#22d3ee" stroke-width="1.2"/>
-                            <g clip-path="url(#chip-clip)"><rect class="chip-scan" x="474" y="54" width="124" height="24" fill="url(#chip-light)"/></g>
-                            <path class="chip-code" d="M519 113L503 128L519 143M553 113L569 128L553 143M542.5 107L529.5 149"/>
-                        </svg>
+                            <g class="chip-orbs">
+                                <circle class="a" cx="500" cy="98" r="50" fill="url(#chip-cyan)"/>
+                                <circle class="b" cx="570" cy="160" r="54" fill="url(#chip-blue)"/>
+                            </g>
+                        </svg></div>
+                        <div class="chip-glass">
+                            <div class="chip-body"><span class="chip-scan"></span></div>
+                            <svg viewBox="0 0 148 148" focusable="false">
+                                <defs>
+                                    <linearGradient id="chip-rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0feff" stop-opacity=".95"/><stop offset=".3" stop-color="#a5f3fc" stop-opacity=".42"/><stop offset=".55" stop-color="#67e8f9" stop-opacity=".3"/><stop offset=".8" stop-color="#a5f3fc" stop-opacity=".45"/><stop offset="1" stop-color="#f0feff" stop-opacity=".85"/></linearGradient>
+                                    <linearGradient id="chip-fill" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset=".5" stop-color="#cffafe" stop-opacity=".04"/><stop offset="1" stop-color="#a5f3fc" stop-opacity=".12"/></linearGradient>
+                                    <path id="chip-shape" d="M16 27Q16 16 27 16L27.5 16Q29.1 16 29.1 14.4L29.1 7.2Q29.1 4 32.3 4L33.1 4Q36.3 4 36.3 7.2L36.3 14.4Q36.3 16 37.9 16L44 16Q45.6 16 45.6 14.4L45.6 7.2Q45.6 4 48.8 4L49.6 4Q52.8 4 52.8 7.2L52.8 14.4Q52.8 16 54.4 16L60.5 16Q62.1 16 62.1 14.4L62.1 7.2Q62.1 4 65.3 4L66.1 4Q69.3 4 69.3 7.2L69.3 14.4Q69.3 16 70.9 16L77.1 16Q78.7 16 78.7 14.4L78.7 7.2Q78.7 4 81.9 4L82.7 4Q85.9 4 85.9 7.2L85.9 14.4Q85.9 16 87.5 16L93.6 16Q95.2 16 95.2 14.4L95.2 7.2Q95.2 4 98.4 4L99.2 4Q102.4 4 102.4 7.2L102.4 14.4Q102.4 16 104 16L110.1 16Q111.7 16 111.7 14.4L111.7 7.2Q111.7 4 114.9 4L115.7 4Q118.9 4 118.9 7.2L118.9 14.4Q118.9 16 120.5 16L121 16Q132 16 132 27L132 27.5Q132 29.1 133.6 29.1L140.8 29.1Q144 29.1 144 32.3L144 33.1Q144 36.3 140.8 36.3L133.6 36.3Q132 36.3 132 37.9L132 44Q132 45.6 133.6 45.6L140.8 45.6Q144 45.6 144 48.8L144 49.6Q144 52.8 140.8 52.8L133.6 52.8Q132 52.8 132 54.4L132 60.5Q132 62.1 133.6 62.1L140.8 62.1Q144 62.1 144 65.3L144 66.1Q144 69.3 140.8 69.3L133.6 69.3Q132 69.3 132 70.9L132 77.1Q132 78.7 133.6 78.7L140.8 78.7Q144 78.7 144 81.9L144 82.7Q144 85.9 140.8 85.9L133.6 85.9Q132 85.9 132 87.5L132 93.6Q132 95.2 133.6 95.2L140.8 95.2Q144 95.2 144 98.4L144 99.2Q144 102.4 140.8 102.4L133.6 102.4Q132 102.4 132 104L132 110.1Q132 111.7 133.6 111.7L140.8 111.7Q144 111.7 144 114.9L144 115.7Q144 118.9 140.8 118.9L133.6 118.9Q132 118.9 132 120.5L132 121Q132 132 121 132L120.5 132Q118.9 132 118.9 133.6L118.9 140.8Q118.9 144 115.7 144L114.9 144Q111.7 144 111.7 140.8L111.7 133.6Q111.7 132 110.1 132L104 132Q102.4 132 102.4 133.6L102.4 140.8Q102.4 144 99.2 144L98.4 144Q95.2 144 95.2 140.8L95.2 133.6Q95.2 132 93.6 132L87.5 132Q85.9 132 85.9 133.6L85.9 140.8Q85.9 144 82.7 144L81.9 144Q78.7 144 78.7 140.8L78.7 133.6Q78.7 132 77.1 132L70.9 132Q69.3 132 69.3 133.6L69.3 140.8Q69.3 144 66.1 144L65.3 144Q62.1 144 62.1 140.8L62.1 133.6Q62.1 132 60.5 132L54.4 132Q52.8 132 52.8 133.6L52.8 140.8Q52.8 144 49.6 144L48.8 144Q45.6 144 45.6 140.8L45.6 133.6Q45.6 132 44 132L37.9 132Q36.3 132 36.3 133.6L36.3 140.8Q36.3 144 33.1 144L32.3 144Q29.1 144 29.1 140.8L29.1 133.6Q29.1 132 27.5 132L27 132Q16 132 16 121L16 120.5Q16 118.9 14.4 118.9L7.2 118.9Q4 118.9 4 115.7L4 114.9Q4 111.7 7.2 111.7L14.4 111.7Q16 111.7 16 110.1L16 104Q16 102.4 14.4 102.4L7.2 102.4Q4 102.4 4 99.2L4 98.4Q4 95.2 7.2 95.2L14.4 95.2Q16 95.2 16 93.6L16 87.5Q16 85.9 14.4 85.9L7.2 85.9Q4 85.9 4 82.7L4 81.9Q4 78.7 7.2 78.7L14.4 78.7Q16 78.7 16 77.1L16 70.9Q16 69.3 14.4 69.3L7.2 69.3Q4 69.3 4 66.1L4 65.3Q4 62.1 7.2 62.1L14.4 62.1Q16 62.1 16 60.5L16 54.4Q16 52.8 14.4 52.8L7.2 52.8Q4 52.8 4 49.6L4 48.8Q4 45.6 7.2 45.6L14.4 45.6Q16 45.6 16 44L16 37.9Q16 36.3 14.4 36.3L7.2 36.3Q4 36.3 4 33.1L4 32.3Q4 29.1 7.2 29.1L14.4 29.1Q16 29.1 16 27.5Z"/>
+                                    <clipPath id="chip-cut"><use href="#chip-shape"/></clipPath>
+                                </defs>
+                                <use href="#chip-shape" fill="url(#chip-fill)"/>
+                                <use href="#chip-shape" class="chip-edge" clip-path="url(#chip-cut)"/>
+                                <use href="#chip-shape" class="chip-rim"/>
+                                <rect class="chip-die" x="37" y="37" width="74" height="74" rx="10"/>
+                                <circle class="chip-dot" cx="27" cy="27" r="2.2"/>
+                                <path class="chip-code" d="M63 62L50 74L63 86M85 62L98 74L85 86M79 57L69 91"/>
+                            </svg>
+                        </div>
                     </div>
                     <h3>Nuevos proyectos en desarrollo</h3>
                     <p>Muy pronto sumaremos más soluciones de software e infraestructura a este portafolio.</p>
